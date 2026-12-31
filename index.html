@@ -2,7 +2,6 @@
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>KAVOD Control</title>
-<meta name="claude:search" content="Sistema de gestão simples em português com ponto de venda, caixa, encomendas e estoque para barbearia e assados. Visual azul-marinho com detalhes em ciano.">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
 <style>
 .gr{display:grid;grid-template-columns:90px 1fr 95px;gap:8px;align-items:center;margin:6px 0;font-size:13px}.gr i{display:block;background:var(--card);height:18px;border-radius:4px}.gr b{display:block;height:100%;background:var(--cy);border-radius:4px}.gr span:last-child{text-align:right;font-variant-numeric:tabular-nums}
@@ -78,7 +77,7 @@ h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400}.kpis div{
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
 // Preencha com os dados do seu projeto (Project Settings > API). Nunca use a chave service_role/secret.
-const SUPABASE_URL='https://SEU-PROJETO.supabase.co',SUPABASE_KEY='SUA_CHAVE_PUBLICA';
+const SUPABASE_URL='https://ikhgonanxiklxvxvmvgk.supabase.co',SUPABASE_KEY='sb_publishable_uGZY-FXn2UvaaqcIxaQxkg_EEibeqiM';
 const db=supabase.createClient(SUPABASE_URL,SUPABASE_KEY);let versao=0,pedidos=[],busy=false;
 const $=i=>document.getElementById(i),F=['Dinheiro','PIX','Débito','Crédito'],OPS=['Barber Club','Assados','Espetinhos','Balcão'];
 const P=(id,n,o,p,q)=>({id,n,o,p,q});
